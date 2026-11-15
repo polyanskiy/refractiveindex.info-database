@@ -2112,7 +2112,7 @@
           data: main/H2O/nk/Kedenburg.yml
         - PAGE: Max
           name: "Max and Chapados. 2009: Water; n,k 1.67–10400 µm; 25.0 °C"
-          data: main/H2O/nk/Max.yml          
+          data: main/H2O/nk/Max.yml
         - PAGE: Daimon-19.0C
           name: "Daimon and Masumura 2007: Water; n 0.18–1.13 µm; 19.0 °C"
           data: main/H2O/nk/Daimon-19.0C.yml
@@ -5206,6 +5206,15 @@
         - PAGE: Querry
           name: "Querry 1987: n,k 0.270–19.6 µm"
           data: organic/C4H10O3S - diethyl sulfite/nk/Querry.yml
+    - BOOK: fucose
+      name: "C<sub>6</sub>H<sub>12</sub>O<sub>5</sub> (Fucose)"
+      content:
+        - PAGE: Andersen-20
+          name: "Andersen et al. 1978: 20% solution in H2O; n 0.135–0.589, k 0.135–0.163 µm"
+          data: organic/C6H12O5 - fucose/nk/Andersen-20.yml
+        - PAGE: Andersen-30
+          name: "Andersen et al. 1978: 30% solution in H2O; n 0.135–0.621, k 0.135–0.163 µm"
+          data: organic/C6H12O5 - fucose/nk/Andersen-30.yml
     - BOOK: diisopropyl_methylphosphonate
       name: "C<sub>7</sub>H<sub>17</sub>O3P (Diisopropyl methylphosphonate, DIMP)"
       content:
@@ -5245,6 +5254,12 @@
         - PAGE: Juntunen
           name: "Juntunen et al. 2024: n 1.10–1.65 µm"
           data: organic/C12H24O12 - lactose monohydrate/nk/Juntunen.yml
+    - BOOK: cholesterol
+      name: "C<sub>27</sub>H<sub>46</sub>O (Cholesterol)"
+      content:
+        - PAGE: Andersen
+          name: "Andersen et al. 1978: 15% solution in CHCl3; n 0.135–0.641, k 0.135–0.177 µm"
+          data: organic/C27H46O - cholesterol/nk/Andersen.yml
     - BOOK: rhodamine_6g
       name: "C<sub>28</sub>H<sub>31</sub>ClN<sub>2</sub>O<sub>3</sub> (Rhodamine 6G)"
       content:
@@ -6739,54 +6754,60 @@
         - PAGE: Otanicar
           name: "Otanicar et al. 2009: k 0.2–1.5 µm"
           data: other/heat transfer fluids/Therminol VP-1/nk/Otanicar.yml
-    - DIVIDER: "Human body"
+    - DIVIDER: "Biological materials"
     - BOOK: blood
       name: "Blood"
       content:
         - DIVIDER: "Whole blood"
         - PAGE: Rowe
           name: "Rowe et al. 2017: n,k 2–15 µm"
-          data: other/human body/blood/nk/Rowe.yml
+          data: other/biological materials/blood/nk/Rowe.yml
         - PAGE: Liu
           name: "Liu et al. 2019: n 0.400–0.750 µm"
-          data: other/human body/blood/nk/Liu.yml
+          data: other/biological materials/blood/nk/Liu.yml
         - DIVIDER: "Blood components"
         - PAGE: Liu-serum
           name: "Liu et al. 2019: Serum; n 0.400–0.750 µm"
-          data: other/human body/blood/nk/Liu-serum.yml
+          data: other/biological materials/blood/nk/Liu-serum.yml
         - PAGE: Liu-plasma
           name: "Liu et al. 2019: Plasma; n 0.400–0.750 µm"
-          data: other/human body/blood/nk/Liu-plasma.yml
+          data: other/biological materials/blood/nk/Liu-plasma.yml
     - BOOK: adipose_tissue
       name: "Adipose tissue (body fat)"
       content:
         - PAGE: Yanina
           name: "Yanina et al. 2019: n,k 0.475–1.55 µm"
-          data: other/human body/adipose tissue/nk/Yanina.yml
+          data: other/biological materials/adipose tissue/nk/Yanina.yml
     - BOOK: liver
       name: "Liver"
       content:
         - PAGE: Giannios
           name: "Giannios et al. 2017: n,k 0.45–1.551 µm"
-          data: other/human body/liver/nk/Giannios.yml
+          data: other/biological materials/liver/nk/Giannios.yml
     - BOOK: colon
       name: "Colon"
       content:
         - PAGE: Giannios-mucosa
           name: "Giannios et al. 2017: Mucosa; n,k 0.45–1.551 µm"
-          data: other/human body/colon/nk/Giannios-mucosa.yml
+          data: other/biological materials/colon/nk/Giannios-mucosa.yml
         - PAGE: Giannios-submucosa
           name: "Giannios et al. 2017: Submucosa; n,k 0.45–1.551 µm"
-          data: other/human body/colon/nk/Giannios-submucosa.yml
+          data: other/biological materials/colon/nk/Giannios-submucosa.yml
         - PAGE: Giannios-serosa
           name: "Giannios et al. 2017: Serosa; n,k 0.45–1.551 µm"
-          data: other/human body/colon/nk/Giannios-serosa.yml
+          data: other/biological materials/colon/nk/Giannios-serosa.yml
     - BOOK: DNA
       name: "DNA"
       content:
         - PAGE: Inagaki
           name: "Inagaki et al. 1974: n,k 0.015–0.62 µm"
-          data: other/human body/DNA/nk/Inagaki.yml
+          data: other/biological materials/DNA/nk/Inagaki.yml
+    - BOOK: lecithin
+      name: "Lecithin"
+      content:
+        - PAGE: Andersen
+          name: "Andersen et al. 1978: 15% solution in CHCl3; n 0.135–0.641, k 0.135–0.177 µm"
+          data: other/biological materials/lecithin/nk/Andersen.yml
     - DIVIDER: "Soots"
     - BOOK: acetylene_soot
       name: "Acetylene soot"

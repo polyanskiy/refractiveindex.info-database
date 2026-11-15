@@ -1,0 +1,18 @@
+# this file is part of refractiveindex.info database
+# refractiveindex.info database is in the public domain
+# copyright and related rights waived via CC0 1.0
+
+NAMES:
+  - Cholesterol
+  - Cholest-5-en-3beta-ol
+
+ABOUT: |
+    Cholesterol (C<sub>27</sub>H<sub>46</sub>O) is a sterol lipid and an important component of animal cell membranes, where it helps regulate membrane fluidity and permeability. It is also a biosynthetic precursor of steroid hormones and bile acids.
+
+LINKS:
+  - url: https://en.wikipedia.org/wiki/Cholesterol
+    text: Cholesterol - Wikipedia
+  - url: https://www.ebi.ac.uk/chebi/CHEBI:16113
+    text: Cholesterol - ChEBI
+  - url: https://www.ncbi.nlm.nih.gov/books/NBK513326/?report=classic
+    text: "Biochemistry, Cholesterol - NCBI Bookshelf"

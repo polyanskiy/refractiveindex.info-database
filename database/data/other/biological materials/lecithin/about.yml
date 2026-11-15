@@ -1,0 +1,18 @@
+# this file is part of refractiveindex.info database
+# refractiveindex.info database is in the public domain
+# copyright and related rights waived via CC0 1.0
+
+NAMES:
+  - Lecithin
+  - Lecithins
+
+ABOUT: |
+    Lecithin commonly denotes a naturally derived mixture of lipids rich in phospholipids, including phosphatidylcholines, phosphatidylethanolamines,  and phosphatidylinositols. Commercial sources include soybeans and egg yolk. The term is also used more narrowly for phosphatidylcholines. Lecithin is widely used as an emulsifier; its composition depends on its source and processing, so it has no single molecular formula.
+
+LINKS:
+  - url: https://en.wikipedia.org/wiki/Lecithin
+    text: Lecithin - Wikipedia
+  - url: https://www.ncbi.nlm.nih.gov/mesh/68054709
+    text: Lecithins - NLM MeSH
+  - url: https://www.ebi.ac.uk/chebi/CHEBI:64482
+    text: Phosphatidylcholine - ChEBI

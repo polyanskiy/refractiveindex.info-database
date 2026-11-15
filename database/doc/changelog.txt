@@ -5,6 +5,10 @@
     main/D2O/nk/Max.yml
   new data
     organic/CHCl3 - chloroform/nk/Andersen.yml
+    organic/C6H12O5 - fucose/nk/Andersen-20.yml
+    organic/C6H12O5 - fucose/nk/Andersen-30.yml
+    organic/C27H46O - cholesterol/nk/Andersen.yml
+    other/biological materials/lecithin/nk/Andersen.yml
   new data (thanks to Ulrich Galander, University of Vienna, Austria, for submitting data in YAML format!)
     main/GaSb/nk/Galander.yml
     other/semiconductor alloys/AlAs-AlSb/nk/Galander.yml

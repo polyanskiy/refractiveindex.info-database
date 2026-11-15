@@ -1,0 +1,71 @@
+# this file is part of refractiveindex.info database
+# refractiveindex.info database is in the public domain
+# copyright and related rights waived via CC0 1.0
+
+REFERENCES: |
+    M. Andersen, S. Nir, J. M. Heller Jr., L. R. Painter.
+    Optical constants and dispersion equations of lecithin, cholesterol, fucose, and chloroform: Measurements in vacuum-ultraviolet to visible wavelength regions.
+    [*Radiat. Res.* **76**, 493-509 (1978)](https://doi.org/10.2307/3574799)
+NOTES: |
+    15% solution of dipalmitoyl lecithin in chloroform. 27 °C.
+CONDITIONS:
+    temperature: 300.15
+    solvent: CHCl3
+    concentration: 0.15
+DATA:
+  - type: tabulated n
+    data: |
+        0.1348 1.514
+        0.1373 1.576
+        0.1409 1.652
+        0.1442 1.737
+        0.1476 1.810
+        0.1512 1.815
+        0.1550 1.790
+        0.1589 1.774
+        0.1631 1.755
+        0.1675 1.730
+        0.1722 1.692
+        0.1771 1.672
+        0.1823 1.651
+        0.1878 1.634
+        0.1937 1.623
+        0.2000 1.610
+        0.2066 1.591
+        0.2138 1.573
+        0.2214 1.554
+        0.2307 1.533
+        0.2533 1.518
+        0.2707 1.508
+        0.2867 1.498
+        0.2907 1.496
+        0.2967 1.491
+        0.3107 1.487
+        0.3207 1.484
+        0.3307 1.483
+        0.3407 1.476
+        0.3607 1.471
+        0.3807 1.467
+        0.4001 1.463
+        0.4358 1.458
+        0.4607 1.454
+        0.4807 1.452
+        0.5007 1.450
+        0.5460 1.449
+        0.5893 1.446
+        0.6207 1.443
+        0.6407 1.441
+  - type: tabulated k
+    data: |
+        0.1348 0.3172
+        0.1373 0.3410
+        0.1409 0.3464
+        0.1442 0.3333
+        0.1476 0.3092
+        0.1512 0.2755
+        0.1550 0.2204
+        0.1589 0.1467
+        0.1631 0.09233
+        0.1675 0.04967
+        0.1722 0.02121
+        0.1771 0.001524
