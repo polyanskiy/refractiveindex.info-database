@@ -3684,6 +3684,15 @@
         - PAGE: Ermolaev
           name: "Ermolaev et al. 2022: 4.5 nm film; n,k 0.200–10.0 µm"
           data: main/PdSe2/nk/Ermolaev.yml
+        - PAGE: Slavich-a
+          name: "Slavich et al. 2025: n,k(a) 0.250–17.0 µm"
+          data: main/PdSe2/nk/Slavich-a.yml
+        - PAGE: Slavich-b
+          name: "Slavich et al. 2025: n,k(b) 0.250–17.0 µm"
+          data: main/PdSe2/nk/Slavich-b.yml
+        - PAGE: Slavich-c
+          name: "Slavich et al. 2025: n,k(c) 0.250–17.0 µm"
+          data: main/PdSe2/nk/Slavich-c.yml
     - BOOK: PtSe2
       name: "PtSe<sub>2</sub> (Platinum diselenide)"
       content:

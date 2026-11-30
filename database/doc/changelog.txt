@@ -17,9 +17,6 @@
     main/BaTiO3/nk/Kang-e.yml
   new data (thanks to David Redka, Munich University of Applied Sciences, Germany, for submitting data in YAML format!)
     other/alloys/Cr-Mn-Fe-Co-Ni/nk/Redka.yml
-  new data (thanks to Georgy Ermolaev, XPANCEO, Dubai, United Arab Emirates, for submitting data in YAML format!)
-    main/MoS2/Ermolaev-3R-o.yml
-    main/MoS2/Ermolaev-3R-e.yml
   new data (thanks to Emilie Ringe, University of Cambridge, United Kingdom, for submitting data in YAML format!)
     main/Mg/nk/Pehlivan.yml
   new data (thanks to scojo202 for GitHub commit!)
@@ -32,6 +29,11 @@
     main/LiNbO3/nk/Santos-Amador-e.yml
     other/alloys/Au-Ag/nk/Santos-Amador.yml
   new data (thanks to Georgy Ermolaev, XPANCEO, Dubai, United Arab Emirates, for submitting data in YAML format!)
+    main/PdSe2/nk/Slavich-a.yml
+    main/PdSe2/nk/Slavich-b.yml
+    main/PdSe2/nk/Slavich-c.yml
+    main/MoS2/Ermolaev-3R-o.yml
+    main/MoS2/Ermolaev-3R-e.yml
     main/C/nk/Toksumakov-o.yml
     main/C/nk/Toksumakov-o.yml
     main/MoO3/nk/Toksumakov-a.yml
