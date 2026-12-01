@@ -7,6 +7,7 @@ REFERENCES: |
     See also [Isuzu Glass Products](https://www.isuzuglass.com/products/)
 NOTES: |
     Blue filter (IEB, IVB series).
+    The tabulated refractive index is unreliable at 200–201 nm because the [manufacturer’s workbook](https://www.isuzuglass.com/data/Blue%20filter%20%28IEB,%20IVB%20series%29/type1-ieb400.xls) reports a surface reflectance above 100%.
 DATA:
   - type: tabulated nk
     data: |
