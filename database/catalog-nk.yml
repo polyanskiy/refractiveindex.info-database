@@ -6384,7 +6384,7 @@
         - PAGE: Wu-25.0C-e
           name: "Wu et al. 1993: n(e) 0.4–0.8 µm; 25.0 °C"
           data: other/liquid crystals/5PCH/nk/Wu-25.0C-e.yml
-        - PAGE: Wu-30.4-o
+        - PAGE: Wu-30.4C-o
           name: "Wu et al. 1993: n(o) 0.4–0.8 µm; 30.4 °C"
           data: other/liquid crystals/5PCH/nk/Wu-30.4C-o.yml
         - PAGE: Wu-30.4C-e
