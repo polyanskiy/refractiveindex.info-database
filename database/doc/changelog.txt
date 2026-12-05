@@ -29,6 +29,8 @@
     main/LiNbO3/nk/Santos-Amador-e.yml
     other/alloys/Au-Ag/nk/Santos-Amador.yml
   new data (thanks to Georgy Ermolaev, XPANCEO, Dubai, United Arab Emirates, for submitting data in YAML format!)
+    main/GaS/nk/Slavich-o.yml
+    main/GaS/nk/Slavich-e.yml
     main/PdSe2/nk/Slavich-a.yml
     main/PdSe2/nk/Slavich-b.yml
     main/PdSe2/nk/Slavich-c.yml

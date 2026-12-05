@@ -3114,12 +3114,18 @@
         - PAGE: Kato-e
           name: "Kato and Umemura 2011: n(e) 0.633–10.6 µm"
           data: main/GaS/nk/Kato-e.yml
+        - PAGE: Slavich-o
+          name: "Slavich et al. 2026: n,k(o) 0.250–10.0 µm"
+          data: main/GaS/nk/Slavich-o.yml
+        - PAGE: Slavich-e
+          name: "Slavich et al. 2026: n(e) 0.250–1.70 µm"
+          data: main/GaS/nk/Slavich-e.yml
         - DIVIDER: "Multilayer flakes"
         - PAGE: Zotev-o
-          name: "Zotev et al. 2023: n,k(o) 0.36–1.0 µm"
+          name: "Zotev et al. 2023: n(o) 0.36–1.0 µm"
           data: main/GaS/nk/Zotev-o.yml
         - PAGE: Zotev-e
-          name: "Zotev et al. 2023: n,k(e) 0.36–1.0 µm"
+          name: "Zotev et al. 2023: n(e) 0.36–1.0 µm"
           data: main/GaS/nk/Zotev-e.yml
     - BOOK: GeS2
       name: "GeS<sub>2</sub> (Germanium disulfide)"
