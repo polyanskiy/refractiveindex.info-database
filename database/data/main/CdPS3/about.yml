@@ -1,0 +1,17 @@
+# this file is part of refractiveindex.info database
+# refractiveindex.info database is in the public domain
+# copyright and related rights waived via CC0 1.0
+
+NAMES:
+  - Cadmium phosphorus trisulfide
+  - Cadmium thiophosphate
+  - CdPS<sub>3</sub>
+
+ABOUT: |
+    Cadmium phosphorus trisulfide (CdPS<sub>3</sub>) is a layered semiconductor belonging to the family of metal phosphorus trichalcogenides (MPX<sub>3</sub>). It crystallizes in a monoclinic structure (space group C2/m), with adjacent layers held together by weak van der Waals forces, allowing mechanical exfoliation down to individual atomic layers. Unlike many other members of this material family, CdPS<sub>3</sub> is diamagnetic.
+
+    CdPS<sub>3</sub> exhibits a wide indirect bandgap (approximately 3.1–3.5 eV), a high in-plane refractive index approaching 3 in the near-ultraviolet, and pronounced optical anisotropy between the in-plane and out-of-plane directions. The combination of a high refractive index and broad transparency extending from the visible to the mid-infrared makes CdPS<sub>3</sub> a promising material for integrated photonics, optical waveguides, metasurfaces, and ultraviolet photodetectors.
+
+LINKS:
+  - url: https://quantumlab.uark.edu/cdps3/
+    text: CdPS3 - Quantum Materials Lab, University of Arkansas

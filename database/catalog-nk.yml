@@ -3053,6 +3053,24 @@
         - PAGE: Ghosal
           name: "Ghosal et al. 1993: n 7.3–11 µm"
           data: main/CS2/nk/Ghosal.yml
+    - BOOK: CdGa2S4
+      name: "CdGa<sub>2</sub>S<sub>4</sub> (Cadmium gallium sulfide)"
+      content:
+        - PAGE: Kato-o
+          name: "Kato et al. 2017: n(o) 0.490–7.52 µm"
+          data: main/CdGa2S4/nk/Kato-o.yml
+        - PAGE: Kato-e
+          name: "Kato et al. 2017: n(e) 0.490–7.52 µm"
+          data: main/CdGa2S4/nk/Kato-e.yml
+    - BOOK: CdPS3
+      name: "CdPS<sub>3</sub> (Cadmium phosphorus trisulfide)"
+      content:
+        - PAGE: Povolotskiy-o
+          name: "Povolotskiy et al. 2026: n,k(o) 0.250–16.0 µm"
+          data: main/CdPS3/nk/Povolotskiy-o.yml
+        - PAGE: Povolotskiy-e
+          name: "Povolotskiy et al. 2026: n(e) 0.250–16.0 µm"
+          data: main/CdPS3/nk/Povolotskiy-e.yml
     - BOOK: CdS
       name: "CdS (Cadmium sulfide)"
       content:
@@ -3072,16 +3090,7 @@
           data: main/CdS/nk/Ninomiya-o.yml
         - PAGE: Ninomiya-e
           name: "Ninomiya and Adachi 1995: n,k(e) 0.218–1.03 µm"
-          data: main/CdS/nk/Ninomiya-e.yml
-    - BOOK: CdGa2S4
-      name: "CdGa<sub>2</sub>S<sub>4</sub> (Cadmium gallium sulfide)"
-      content:
-        - PAGE: Kato-o
-          name: "Kato et al. 2017: n(o) 0.490–7.52 µm"
-          data: main/CdGa2S4/nk/Kato-o.yml
-        - PAGE: Kato-e
-          name: "Kato et al. 2017: n(e) 0.490–7.52 µm"
-          data: main/CdGa2S4/nk/Kato-e.yml
+          data: main/CdS/nk/Ninomiya-e.yml          
     - BOOK: CuGaS2
       name: "CuGaS<sub>2</sub> (Copper gallium sulfide)"
       content:
