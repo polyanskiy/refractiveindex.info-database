@@ -5983,7 +5983,7 @@
           data: other/intermetallics/PtAl2/nk/Chen.yml
     - DIVIDER: "Mixed crystals"
     - BOOK: AgGaS2-AgInS2
-      name: "AgGaS<sub>2</sub>-AgInS<sub>2</sub>"
+      name: "AgGaS<sub>2</sub>-AgInS<sub>2</sub> (Silver gallium indium sulfide)"
       content:
         - PAGE: Kato-o
           name: "Kato et al. 2021: n(o) 0.565–10.6 µm"
@@ -5991,6 +5991,12 @@
         - PAGE: Kato-e
           name: "Kato et al. 2021: n(e) 0.565–10.6 µm"
           data: other/mixed crystals/AgGaS2-AgInS2/nk/Kato-e.yml
+    - BOOK: CuGaS2-CuInS2
+      name: "CuGaS<sub>2</sub>-CuInS<sub>2</sub> (Copper gallium indium sulfide)"
+      content:
+        - PAGE: Bertin
+          name: "Bertin et al. 2026: n(o) 0.250–1.80 µm"
+          data: other/mixed crystals/CuGaS2-CuInS2/nk/Bertin.yml
     - BOOK: HfO2-Y2O3
       name: "HfO<sub>2</sub>-Y<sub>2</sub>O<sub>3</sub> (Hafnium dioxide - Yttrium oxide)"
       content:

@@ -1,0 +1,14 @@
+# this file is part of refractiveindex.info database
+# refractiveindex.info database is in the public domain
+# copyright and related rights waived via CC0 1.0
+
+NAMES:
+  - Copper gallium indium sulfide
+  - Copper indium gallium sulfide
+  - Cu(Ga,In)S<sub>2</sub>
+  - Cu(In,Ga)S<sub>2</sub>
+
+ABOUT: |
+    CuGaS<sub>2</sub>–CuInS<sub>2</sub> mixed crystals are quaternary semiconductor solid solutions belonging to the family of I–III–VI<sub>2</sub> chalcopyrites. Their composition can be expressed as CuGa<sub>1−x</sub>In<sub>x</sub>S<sub>2</sub>, where x varies from 0 to 1. Gallium and indium occupy equivalent sites in the tetragonal chalcopyrite structure (space group I−42d).
+
+    These materials exhibit a composition-dependent direct bandgap ranging from approximately 1.5 eV for CuInS<sub>2</sub> to 2.5 eV for CuGaS<sub>2</sub>. Their optical properties, including refractive index, birefringence, and absorption edge, can be tailored by adjusting the gallium-to-indium ratio. The tunable bandgap, high optical absorption coefficient, and noncentrosymmetric crystal structure make these materials attractive for photovoltaic devices, photodetectors, and nonlinear optical applications.

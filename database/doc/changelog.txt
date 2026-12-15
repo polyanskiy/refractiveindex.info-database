@@ -1,6 +1,8 @@
 ﻿============================== Next release ==============================
 
-  new data (thanks to Simon Langlois, UBoise State University, ID, USA, for submitting data in YAML format!)
+  new data (thanks to Eugène Bertin, University of Rennes, France, for submitting data in YAML format!)
+    other/mixed crystals/CuGaS2-CuInS2/nk/Bertin.yml
+  new data (thanks to Simon Langlois, Boise State University, ID, USA, for submitting data in YAML format!)
     main/H2O/nk/Max.yml
     main/D2O/nk/Max.yml
   new data
