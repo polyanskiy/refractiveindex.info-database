@@ -7,7 +7,7 @@ REFERENCES: |
     Index of refraction of single-crystal selenium.
     [*J. Opt. Soc. Am.*, **59**, 72-73 (1969)](https://doi.org/10.1364/JOSA.59.000072)
 NOTES: |
-    Single-crystal selenium; 23 °C; Extraordinary optical constants (e),
+    Single-crystal selenium; 23 °C; Extraordinary optical constants (e).
 CONDITIONS:
     temperature: 296
     optical_component: e
