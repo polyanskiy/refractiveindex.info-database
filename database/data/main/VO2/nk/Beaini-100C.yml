@@ -8,11 +8,11 @@ REFERENCES: |
     [*Sol. Energy Mater. Sol. Cells* **205**, 110260 (2020)](https://doi.org/10.1016/j.solmat.2019.110260)
     (Data points extracted from Fig. 1)
 NOTES: |
-    70 nm-thick VO<sub>2</sub> film deposited on SiO<sub>2</sub> substrate. 100 °C.
+    70 nm-thick VO<sub>2</sub> film deposited on Si substrate. 100 °C.
 CONDITIONS:
     temperature: 373
     film_thickness: 70e-9
-    substrate: SiO2
+    substrate: Si
 DATA:
   - type: tabulated nk
     data: |

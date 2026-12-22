@@ -13,7 +13,7 @@ REFERENCES: |
 NOTES: |
     Extraordinary optical constants (e). 25 °C.
 CONDITIONS:
-    temperature: 198
+    temperature: 298
     optical_component: e
 DATA:
   - type: formula 4

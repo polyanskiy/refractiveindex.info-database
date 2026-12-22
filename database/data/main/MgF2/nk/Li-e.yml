@@ -10,6 +10,7 @@ REFERENCES: |
 NOTES: |
     293 K (20 °C). Extraordinary optical constants (e).
 CONDITIONS:
+    temperature: 293
     optical_component: e
 DATA:
   - type: formula 1

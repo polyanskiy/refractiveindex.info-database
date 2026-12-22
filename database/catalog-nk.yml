@@ -3048,7 +3048,7 @@
           name: "Chang et al. 2024: n 0.4–2.0 µm"
           data: main/CS2/nk/Chang.yml
         - PAGE: Chemnitz
-          name: "Chemnitz et al. 2017: n 0.3–12 µm"
+          name: "Chemnitz et al. 2017: n 0.3–5.8 µm"
           data: main/CS2/nk/Chemnitz.yml
         - PAGE: Ghosal
           name: "Ghosal et al. 1993: n 7.3–11 µm"
@@ -3471,12 +3471,12 @@
       name: "Se (Selenium)"
       content:
         - DIVIDER: "Bulk"
-        - PAGE: Campel-o
-          name: "Campel and Johnson 1969: n(o) 1.06–10.6 µm"
-          data: main/Se/nk/Campel-o.yml
-        - PAGE: Campel-e
-          name: "Campel and Johnson 1969: n(e) 1.06–10.6 µm"
-          data: main/Se/nk/Campel-e.yml
+        - PAGE: Gampel-o
+          name: "Gampel and Johnson 1969: n(o) 1.06–10.6 µm"
+          data: main/Se/nk/Gampel-o.yml
+        - PAGE: Gampel-e
+          name: "Gampel and Johnson 1969: n(e) 1.06–10.6 µm"
+          data: main/Se/nk/Gampel-e.yml
         - DIVIDER: "Thin film"
         - PAGE: Ciesielski
           name: "Ciesielski et al. 2018: 25-nm film; n,k 0.2–2 µm"

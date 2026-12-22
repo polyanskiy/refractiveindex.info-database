@@ -15,4 +15,4 @@ CONDITIONS:
 DATA:
   - type: tabulated n2
     data: |
-        1.030 3.12e-20
+        1.030 2.12e-20
