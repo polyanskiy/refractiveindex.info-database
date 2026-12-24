@@ -338,6 +338,9 @@
         - PAGE: Johnson
           name: "Johnson and Christy 1972: n,k 0.188–1.937 µm"
           data: main/Au/nk/Johnson.yml
+        - PAGE: Franta
+          name: "Franta 2026: Polycrystalline film; n,k 0.114–12400 µm"
+          data: main/Au/nk/Franta.yml
         - PAGE: Chen
           name: "Chen et al. 2025: n,k 0.210–0.600 µm"
           data: main/Au/nk/Chen.yml

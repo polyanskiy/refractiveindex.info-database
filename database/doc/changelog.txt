@@ -1,5 +1,7 @@
 ﻿============================== Next release ==============================
 
+  new data (thanks to Daniel Franta!)
+    main/Au/nk/Franta.yml
   new data (thanks to Eugène Bertin, University of Rennes, France, for submitting data in YAML format!)
     other/mixed crystals/CuGaS2-CuInS2/nk/Bertin.yml
   new data (thanks to Simon Langlois, Boise State University, ID, USA, for submitting data in YAML format!)
