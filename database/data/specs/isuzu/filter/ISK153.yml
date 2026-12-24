@@ -8,6 +8,7 @@ REFERENCES: |
 NOTES: |
     Heat absorbing filter (ISK series).
     Glass type: P<sub>2</sub>O<sub>5</sub>-Al<sub>2</sub>O<sub>3</sub>.
+    The tabulated refractive index is unreliable at 200–205 nm and 207 nm because the [manufacturer’s workbook](https://www.isuzuglass.com/data/Heat%20absorbing%20filter%20%28ISK%20series%29/type1-isk153.xls) reports a surface reflectance above 100%.
 DATA:
   - type: tabulated nk
     data: |

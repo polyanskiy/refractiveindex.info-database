@@ -7,6 +7,7 @@ REFERENCES: |
     See also [Isuzu Glass Products](https://www.isuzuglass.com/products/)
 NOTES: |
     Green filter (IVG series).
+    The tabulated refractive index is unreliable at 200–203 nm because the [manufacturer’s workbook](https://www.isuzuglass.com/data/Green%20filter%20%28IVG%20series%29/type1-ivg540.xls) reports a surface reflectance above 100%.
 DATA:
   - type: tabulated nk
     data: |

@@ -8,6 +8,7 @@ REFERENCES: |
 NOTES: |
     UV transmitting filter (IHU series).
     Glass type: SiO<sub>2</sub>-B<sub>2</sub>O<sub>3</sub>.
+    The tabulated refractive index is unreliable at 200 nm because the [manufacturer’s workbook](https://www.isuzuglass.com/data/UV%20transmitting%20filter%20%28IHU%20series%29/type1-ihu350.xls) reports a surface reflectance above 100%.
 DATA:
   - type: tabulated nk
     data: |
